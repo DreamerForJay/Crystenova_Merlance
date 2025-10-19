@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Merlance 智慧記憶項鍊</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec7f13",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+            "card-light": "rgba(255, 255, 255, 0.5)",
+            "card-dark": "rgba(40, 30, 20, 0.5)",
+            "text-light": "#1b140d",
+            "text-dark": "#f8f7f6",
+            "text-muted-light": "#9a734c",
+            "text-muted-dark": "#a8998a"
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          boxShadow: {
+            'glow': '0 0 20px rgba(236, 127, 19, 0.3)',
+          },
+          backdropBlur: {
+            'xl': '20px',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .glassmorphic {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .dark .glassmorphic {
+      background: rgba(40, 30, 20, 0.2);
+      border: 1px solid rgba(248, 247, 246, 0.2);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+<script src="../assets/i18n.js"></script>
+<script src="../assets/app.js"></script>
+<div class="relative min-h-screen w-full flex flex-col">
+<!-- Background Glow Effect -->
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+<div class="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 bg-primary/20 rounded-full filter blur-3xl opacity-50"></div>
+<div class="absolute bottom-0 right-0 w-1/2 h-1/2 bg-primary/20 rounded-full filter blur-3xl opacity-50"></div>
+</div>
+<div class="relative z-10 flex-grow flex flex-col p-6 space-y-6">
+<!-- Profile Header -->
+<div class="flex items-center space-x-4">
+<div class="w-16 h-16 rounded-full bg-center bg-cover" data-alt="Profile picture of Sarah" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1kAlrwEX1gA-ORdgawgh4VAMSNClrQAxDykUnhqYDSf8FsS0MkEMT96JfsJzmiANHD2wZ7x1GeoY-AcFaFtUojdbG4cQT30TfgkkduEsAtW3ncgCA2ZDbR2GmPV3JallRr5bTgKs8vvFNBVlyO8tDEyRjMwxnuzDxfCZbA90EI_e8gOXTzB8IXBxuiAzgZJBhVHmIYkTwELK6NKqIg3izWHds0vuJr9UbMJgVyxOwcvw9JXB15SzCAbChxVyS8w3u5Hh9WoWKleg');"></div>
+<h1 class="text-2xl font-bold" data-i18n="home.welcome_back">Welcome back, John</h1>
+</div>
+<!-- Pendant Status Card -->
+<div class="glassmorphic p-4 rounded-xl shadow-lg">
+<h2 class="text-lg font-bold mb-2" data-i18n="home.pendant_status">Pendant Status</h2>
+<div class="flex justify-between items-center text-sm">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-primary">battery_full</span>
+<span class="text-text-muted-light dark:text-text-muted-dark" data-i18n="home.battery_80">Battery: 80%</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-primary">wifi</span>
+<span class="text-text-muted-light dark:text-text-muted-dark" data-i18n="home.connected">Connected</span>
+</div>
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined" style="color: var(--guide-light-color, #ec7f13);">light_mode</span>
+<span class="text-text-muted-light dark:text-text-muted-dark" data-i18n="home.gentle_glow">Gentle Glow</span>
+</div>
+</div>
+</div>
+<!-- Quick Actions Grid -->
+<div>
+<h2 class="text-xl font-bold mb-4" data-i18n="home.quick_actions">Quick Actions</h2>
+<div class="grid grid-cols-2 gap-4">
+<a class="flex flex-col items-center justify-center space-y-2 p-4 glassmorphic rounded-xl shadow-lg text-center cursor-pointer" href="../merlance_memories_screen/code.html">
+<span class="material-symbols-outlined text-4xl text-primary">mic</span>
+<span class="font-semibold text-sm" data-i18n="home.record_memory">Record Memory</span>
+</a>
+<a class="flex flex-col items-center justify-center space-y-2 p-4 glassmorphic rounded-xl shadow-lg text-center cursor-pointer" href="../merlance_guide_light_screen/code.html">
+<span class="material-symbols-outlined text-4xl text-primary">wb_incandescent</span>
+<span class="font-semibold text-sm" data-i18n="home.guide_light">Guide Light</span>
+</a>
+<a class="flex flex-col items-center justify-center space-y-2 p-4 glassmorphic rounded-xl shadow-lg text-center cursor-pointer" href="../merlance_safety_screen/code.html">
+<span class="material-symbols-outlined text-4xl text-primary">location_on</span>
+<span class="font-semibold text-sm" data-i18n="home.locate_senior">Locate Senior</span>
+</a>
+<a class="flex flex-col items-center justify-center space-y-2 p-4 glassmorphic rounded-xl shadow-lg text-center cursor-pointer bg-red-500/20 dark:bg-red-500/30" href="../merlance_safety_screen/code.html">
+<span class="material-symbols-outlined text-4xl text-red-500">sos</span>
+<span class="font-semibold text-sm text-red-500" data-i18n="home.sos_help">SOS Help</span>
+</a>
+</div>
+</div>
+<!-- Next Reminder Card -->
+<div class="glassmorphic p-4 rounded-xl shadow-lg flex items-center justify-between">
+<div>
+<p class="font-bold" data-i18n="home.next_reminder">Next Reminder</p>
+<p class="text-text-muted-light dark:text-text-muted-dark" data-i18n="home.take_med_time">Take medication at 10:00 AM</p>
+</div>
+<button class="material-symbols-outlined">more_vert</button>
+</div>
+<!-- Activity Feed -->
+<div>
+<h2 class="text-xl font-bold mb-4" data-i18n="home.activity_feed">Activity Feed</h2>
+<div class="space-y-3">
+<div class="glassmorphic p-4 rounded-xl shadow-lg flex items-center space-x-4">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">graphic_eq</span>
+</div>
+<div>
+<p class="font-semibold" data-i18n="home.voice_message_sent">Voice message sent</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Today, 9:45 AM</p>
+</div>
+</div>
+<div class="glassmorphic p-4 rounded-xl shadow-lg flex items-center space-x-4">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">pin_drop</span>
+</div>
+<div>
+<p class="font-semibold" data-i18n="home.location_updated">Location updated</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Today, 9:30 AM</p>
+</div>
+</div>
+<div class="glassmorphic p-4 rounded-xl shadow-lg flex items-center space-x-4">
+<div class="w-10 h-10 rounded-full bg-red-500/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-red-500">sos</span>
+</div>
+<div>
+<p class="font-semibold" data-i18n="home.sos_alert_triggered">SOS alert triggered</p>
+<p class="text-sm text-text-muted-light dark:text-text-muted-dark">Yesterday, 8:15 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="sticky bottom-0 left-0 right-0 glassmorphic p-2">
+<div class="flex justify-around items-center">
+<a class="flex flex-col items-center space-y-1 text-primary" href="../merlance_home_screen/code.html">
+<span class="material-symbols-outlined">home</span>
+<span class="text-xs font-medium" data-i18n="common.home">Home</span>
+</a>
+<a class="flex flex-col items-center space-y-1 text-text-muted-light dark:text-text-muted-dark" href="../merlance_memories_screen/code.html">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="text-xs font-medium" data-i18n="common.memories">Memories</span>
+</a>
+<a class="flex flex-col items-center space-y-1 text-text-muted-light dark:text-text-muted-dark" href="../merlance_settings_screen/code.html">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-xs font-medium" data-i18n="common.settings">Settings</span>
+</a>
+<a class="flex flex-col items-center space-y-1 text-text-muted-light dark:text-text-muted-dark" href="../merlance_assistant_screen/code.html">
+<span class="material-symbols-outlined">help</span>
+<span class="text-xs font-medium" data-i18n="common.help">Help</span>
+</a>
+</div>
+</div>
+<!-- Floating Language Toggle Button -->
+<button id="lang-toggle" class="fixed top-3 right-3 z-20 px-3 py-1 rounded-full bg-primary text-white text-sm shadow-glow">EN</button>
+</div>
+</body></html>

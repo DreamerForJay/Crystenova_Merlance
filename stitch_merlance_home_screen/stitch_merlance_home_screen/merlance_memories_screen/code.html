@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pendant - Memories</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec7f13",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Lexend"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#1b140d] dark:text-[#f8f7f6]">
+<script src="../assets/i18n.js"></script>
+<script src="../assets/app.js"></script>
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#e7dbcf] dark:border-background-dark/20 px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-primary">
+<div class="size-4">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#1b140d] dark:text-[#f8f7f6] text-lg font-bold leading-tight tracking-[-0.015em]" data-i18n="memories.pendant">Pendant</h2>
+</div>
+<div class="flex items-center gap-9">
+<a class="text-[#1b140d] dark:text-[#f8f7f6] text-sm font-medium leading-normal" href="../merlance_home_screen/code.html" data-i18n="memories.nav_home">Home</a>
+<a class="text-primary text-sm font-medium leading-normal" href="../merlance_memories_screen/code.html" data-i18n="memories.nav_memories">Memories</a>
+<a class="text-[#1b140d] dark:text-[#f8f7f6] text-sm font-medium leading-normal" href="../merlance_settings_screen/code.html" data-i18n="memories.nav_family">Family</a>
+<a class="text-[#1b140d] dark:text-[#f8f7f6] text-sm font-medium leading-normal" href="../merlance_settings_screen/code.html" data-i18n="memories.nav_settings">Settings</a>
+</div>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<label class="flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-[#9a734c] dark:text-[#f8f7f6]/60 flex border-none bg-[#f3ede7] dark:bg-[#2e2317] items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input id="memories-search" class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-[#1b140d] dark:text-[#f8f7f6] focus:outline-0 focus:ring-0 border-none bg-[#f3ede7] dark:bg-[#2e2317] focus:border-none h-full placeholder:text-[#9a734c] dark:placeholder:text-[#f8f7f6]/60 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" data-i18n="placeholders.search" placeholder="Search" value=""/>
+</div>
+</label>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture, an abstract image of a person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlNAfvnOqxkERE9EUboA3rkoO3O29uvORKIh4giyxlZUCC5xfgIR9i_UwwQWGPIKzRkzIJ_WZlrHJQwi6QoA4sUQrw1mW83U33rAUT2hNYJvoaI5-HQUTp_azFyuAtQxiC61Y9lPWYD2gcieUDwHd3gP6sLRperXP-rGwk2wH16qT5g1HNmYedBf1yelM1-KqF0MGefuxVVoSHA9_HkZRmGcFGRaKZCtqMNBsxnEDW8EH6ktOKoFFul7TkPpGJYCO94FRtf34pTws");'></div>
+</div>
+</header>
+<main class="flex-1">
+<div class="flex flex-wrap justify-between gap-3 p-4 pt-10">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-4xl font-black leading-tight tracking-[-0.033em]" data-i18n="memories.title">Memories</p>
+<p class="text-[#9a734c] dark:text-[#f8f7f6]/60 text-base font-normal leading-normal" data-i18n="memories.subtitle">Reconnect with your cherished moments.</p>
+</div>
+</div>
+<div class="pb-3">
+<div class="flex border-b border-[#e7dbcf] dark:border-background-dark/20 px-4 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-primary pb-[13px] pt-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]" data-i18n="memories.tab_family_voices">Family Voices</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#9a734c] dark:text-[#f8f7f6]/60 pb-[13px] pt-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]" data-i18n="memories.tab_ai">AI-Reconstructed</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#9a734c] dark:text-[#f8f7f6]/60 pb-[13px] pt-4" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]" data-i18n="memories.tab_photos">Photos &amp; Videos</p>
+</a>
+</div>
+</div>
+<div id="memories-grid" class="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 p-4">
+<div class="flex flex-col gap-3 pb-3 bg-white/30 dark:bg-black/10 backdrop-blur-lg border border-white/50 dark:border-black/20 rounded-xl p-4 shadow-sm" data-title="Summer Vacation">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A tranquil beach scene at sunset" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4n2_EuNBHsOCp5Fw_f5w8OZi5IcdkuBtQO9Owl0l6pv9gUbkZAU0oYCq2_88vbkx6J_XlvlcA-_I4thKz-o_fedmPebYIAI18P4_7OlqXykKTIXIjKAsDxCH3Yqn8GKNOMJNmJXMrEXoWvvGbmjmn7eDDcj1Z7ept5_wMtsqrN8xQ6dLUwGqfmcw5xhtKLzpebGIf0_I9Q38AcSvEdFfgHgO7i810nsunJbCeqKqd32RJ0V-sB-E9WvRGpu51K_BHr5wID3qLfv0");'></div>
+<div>
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-base font-medium leading-normal">Summer Vacation</p>
+<button class="text-primary text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-base">play_circle</span>
+                    <span data-i18n="memories.play_voice">Play Voice</span>
+                  </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 bg-white/30 dark:bg-black/10 backdrop-blur-lg border border-white/50 dark:border-black/20 rounded-xl p-4 shadow-sm" data-title="Birthday Party">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A birthday cake with lit candles" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlQkxQkz_rBzKzZxUdWN9vvXX809GDVfj2p_Lk2pjQxdEzxDgrONxFi3Ba2kzcbAVqs5698Bl3zFm_Peft97Lqo0y-BSK1sjQrM-uvfgFKeHXft2SIZ5Z2LKH4UmHADeZFGi6NwBbqZxU92XEZSwhowT9dl1CdR6QtOxxBz58rhG2gXQ5dyWNdsvpDkYDoEO1G_YSS1yfb2Dxbxzt2Dc-JPgTxFZBh3s0HeNd0hhoYqkKJrt_eoM5f7O3nNcPWOhlg19g_l_1gtF4");'></div>
+<div>
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-base font-medium leading-normal">Birthday Party</p>
+<button class="text-primary text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-base">play_circle</span>
+                    <span data-i18n="memories.play_voice">Play Voice</span>
+                  </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 bg-white/30 dark:bg-black/10 backdrop-blur-lg border border-white/50 dark:border-black/20 rounded-xl p-4 shadow-sm" data-title="Graduation Day">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A graduate in a cap and gown holding a diploma" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDtZiLj-TbvmyTbieC4Ty7apV7yYybW4cjVmpOmGtuQgTaEcJ2a68jlr9bBxY1UpJn__HtvWjcRZ3kxu01gc7BEQ29GLWaj0EFwpfCj0Ytep_BNy4nZ0joKll_sTmPuI4JSrZO88MAJ6DSj2WMr7Rya2PSu71LgxvQX-us_GO2OOqNJqTF61E7eLV-KNp9AHySBtdGm9pGMPL8TVcizOeeMT4IoL21YGAVSIdGi_hy2TG0zwQUfk9nvIITdt4lWBIjbIZ2Mnm-T2Ew");'></div>
+<div>
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-base font-medium leading-normal">Graduation Day</p>
+<button class="text-primary text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-base">play_circle</span>
+                    <span data-i18n="memories.play_voice">Play Voice</span>
+                  </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 bg-white/30 dark:bg-black/10 backdrop-blur-lg border border-white/50 dark:border-black/20 rounded-xl p-4 shadow-sm" data-title="First Steps">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A baby's tiny feet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuClEtqEPlzOusomvr25CSlDCxw_ijv58G7UhT9kx2MHrfebUve1GNUcSY6Zb84gujY4jPyw1a8Mhnot4uARKrQq0O2_3SrIy3ggHGHRgCPHT4Q_WXxhVBvEo-i6oAboiO7xX4nIVzYHjZ7iWw5FHcYMTUTHgRuBF-6TIQivtMW35vomJTBvPKZm_KrLKLu-6pMyzCMvBHPAKxgLcx8MqvP_mnlT5XKSaPSj1ju2hRzlPAFWr4R2DFTG_LkQb_qKSElWRpPYrwR_Qh0");'></div>
+<div>
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-base font-medium leading-normal">First Steps</p>
+<button class="text-primary text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-base">play_circle</span>
+                    <span data-i18n="memories.play_voice">Play Voice</span>
+                  </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 bg-white/30 dark:bg-black/10 backdrop-blur-lg border border-white/50 dark:border-black/20 rounded-xl p-4 shadow-sm" data-title="Wedding Anniversary">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="An elderly couple holding hands" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDrzwVXWt9AdTxEjPohDcGaf919LzpwKXJfLYnFNQsXukdxVBQwis_F3xYDpbNSJdcQ7aJEjiZUwna_vuwXml4uh9j4hRGFuSjbY4gF-ckTznhbSrWDqwVxhaclyBLhGTsWhuI4G1mybBU60rgOdqgDAyfk6KLvIh7SPqLN_214mAm-yTxriY4k2Shyg3BwwxktwnLRsG_AZEv4OuhEkkBCu-WeCwCrYLh4WAIMRRPsTeyE-c3CV8-49hNZs_VoiI9YZU0dz6G6sgg");'></div>
+<div>
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-base font-medium leading-normal">Wedding Anniversary</p>
+<button class="text-primary text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-base">play_circle</span>
+                    <span data-i18n="memories.play_voice">Play Voice</span>
+                  </button>
+</div>
+</div>
+<div class="flex flex-col gap-3 pb-3 bg-white/30 dark:bg-black/10 backdrop-blur-lg border border-white/50 dark:border-black/20 rounded-xl p-4 shadow-sm" data-title="Family Reunion">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" data-alt="A large family gathered outdoors for a photo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBcLBK8AO8bzYLvwLsPfYCCS9aDcwtRLQxc3MxBlKnP5LARQ9SJ0Mbqs0dMgD7_9SYLzVD0r1qB-k3AwYuFUHck2dcoG3Gwmf9KzmrZyba3S5KAsKqhjIRGUSvmI79ZL6Sa4X-X6oHeE9adhN6WDDUbIbfMmK5w_-Yj4oYoI8GPWuxxNsDTZSZa6919MXv7NAWOMnItkwEH6k9vwR1EqGq4w2wfuMRckijlIhWmXFDM-66XUowtIjIJ-2IFr_WOVf7OMI42ztlfCoc");'></div>
+<div>
+<p class="text-[#1b140d] dark:text-[#f8f7f6] text-base font-medium leading-normal">Family Reunion</p>
+<button class="text-primary text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-base">play_circle</span>
+                    <span data-i18n="memories.play_voice">Play Voice</span>
+                  </button>
+</div>
+</div>
+</div>
+<div class="fixed bottom-10 right-10">
+<button id="btn-upload-memory" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-16 px-6 bg-primary text-white shadow-lg hover:bg-primary/90 transition-colors duration-300">
+<span class="material-symbols-outlined text-3xl">add</span>
+<span class="ml-2 text-lg font-bold" data-i18n="memories.upload_memory">Upload Memory</span>
+</button>
+<input id="in-memory-file" type="file" accept="image/*" class="hidden" />
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Reconstruction Consent Dialog -->
+<div class="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center hidden" id="ai-consent-modal">
+<div class="bg-background-light dark:bg-[#2e2317] rounded-xl p-8 max-w-lg w-full m-4 shadow-2xl border border-white/20">
+<h3 class="text-2xl font-bold text-[#1b140d] dark:text-[#f8f7f6]">AI Memory Reconstruction</h3>
+<p class="mt-4 text-[#9a734c] dark:text-[#f8f7f6]/70">
+        Our AI can help enhance and reconstruct fragmented memories from photos and audio clips. This process creates a richer, more complete memory experience.
+      </p>
+<p class="mt-2 text-[#9a734c] dark:text-[#f8f7f6]/70">
+        We respect your privacy. All data is processed securely and you have full control over your memories. Do you consent to using this feature?
+      </p>
+<div class="mt-6 flex justify-end gap-4">
+<button class="px-4 py-2 rounded-lg text-[#1b140d] dark:text-[#f8f7f6] bg-transparent hover:bg-black/5 dark:hover:bg-white/5">Decline</button>
+<button class="px-4 py-2 rounded-lg bg-primary text-white font-semibold hover:bg-primary/90">I Consent</button>
+</div>
+</div>
+</div>
+<!-- Floating Language Toggle Button -->
+<button id="lang-toggle" class="fixed top-3 right-3 z-20 px-3 py-1 rounded-full bg-primary text-white text-sm shadow-glow">EN</button>
+</body></html>
+

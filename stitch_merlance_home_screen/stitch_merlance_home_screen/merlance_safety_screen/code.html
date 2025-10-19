@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Companion App - Safety</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec7f13",
+            "background-light": "#f8f7f6",
+            "background-dark": "#221910",
+          },
+          fontFamily: {
+            "display": ["Lexend"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+ </head>
+<body class="light">
+<script src="../assets/i18n.js"></script>
+<script src="../assets/app.js"></script>
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden font-display" style='font-family: Lexend, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 dark:border-primary/30 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-black dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clippath id="clip0_6_535"><rect fill="white" height="48" width="48"></rect></clippath>
+</defs>
+</svg>
+</div>
+<h2 class="text-black dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]" data-i18n="safety.app">Companion App</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-black dark:text-white text-sm font-medium leading-normal" href="../merlance_home_screen/code.html" data-i18n="safety.nav_home">Home</a>
+<a class="text-primary dark:text-primary text-sm font-bold leading-normal" href="../merlance_safety_screen/code.html" data-i18n="safety.nav_safety">Safety</a>
+<a class="text-black dark:text-white text-sm font-medium leading-normal" href="../merlance_memories_screen/code.html" data-i18n="safety.nav_memories">Memories</a>
+<a class="text-black dark:text-white text-sm font-medium leading-normal" href="#" data-i18n="safety.nav_health">Health</a>
+</div>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-primary/20 dark:bg-primary/30 text-black dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-black dark:text-white text-xl">settings</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User profile picture" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCWYN9s8J0oI1zPF69HIWceHHOhfiqNda9g4qdbbtOfvl6-zQ7NZMgLmuGdiJL6d5eFhxfUUN_KCfwQoBLPwwmuIxK7Kl03BMZTyaKvMeySeGAIkeVOGT8FPiIoQx89WumfwVEvzC_dK7gRsE2tDolpjztcIW5KwkWNNZ-0rrip6Z-d4b6uktkNlnzYapTQg-tLVIj-48R5rO9I8Bg7kx4R64bEl2IacUqI11hRbpcnOys-JPpD2dz6O__4R7n1HwiCCNNLlfyHp_k");'></div>
+</div>
+<button class="md:hidden flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-primary/20 dark:bg-primary/30 text-black dark:text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined text-black dark:text-white text-xl">menu</span>
+</button>
+</header>
+<main class="flex flex-col gap-6 p-4">
+<div class="@container flex flex-col h-full flex-1">
+<div class="flex flex-1 flex-col">
+<div class="bg-cover bg-center flex min-h-[400px] flex-1 flex-col justify-between p-4 @[480px]:rounded-xl @[480px]:p-6" data-alt="A map showing a pin for the user's current location with safety zones for Home, Park, and Clinic highlighted." data-location="San Francisco" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCeHFpNKYbeGcrksxrypWdA73MLMbyQPGo9rKb4PLH7z2Mdjepcfk3YoGrk8Odbd3ZIeTX4-p4ZdQXuVfJhasNTKq8VjN-VPSK_rY4WeHpp9-5KdqeJSw60_KCUMifvSTKeq6BErBXHLBTmomBW_8WQZE-Ul8Zm5q5wGQnIYb7ERTDRM-Gty6Un8cxht-b4ptNUEkfh9ZbB6Ogow0aBY08kjgDyrCoLL_genIMlk4TjTvty57T_8KYeeVXL864rmsdtWp_nnv1t2ag");'>
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<label class="flex flex-col min-w-40 h-12 w-full sm:w-auto">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full">
+<div class="text-black/60 dark:text-white/60 flex border-none bg-background-light dark:bg-background-dark items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input id="safe-search" class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-black dark:text-white focus:outline-0 focus:ring-0 border-none bg-background-light dark:bg-background-dark focus:border-none h-full placeholder:text-black/60 dark:placeholder:text-white/60 pl-2 text-base font-normal leading-normal" placeholder="Search for a location" value=""/>
+</div>
+</label>
+<div class="flex items-center gap-2">
+<span class="text-sm font-medium px-3 py-1.5 rounded-full bg-primary/20 dark:bg-primary/30 text-black dark:text-white">Home</span>
+<span class="text-sm font-medium px-3 py-1.5 rounded-full bg-primary/20 dark:bg-primary/30 text-black dark:text-white">Park</span>
+<span class="text-sm font-medium px-3 py-1.5 rounded-full bg-primary/20 dark:bg-primary/30 text-black dark:text-white">Clinic</span>
+</div>
+</div>
+<div class="flex flex-col items-end gap-3">
+<div class="flex flex-col gap-0.5">
+<button class="flex size-10 items-center justify-center rounded-t-xl bg-background-light dark:bg-background-dark shadow-[0_2px_4px_rgba(0,0,0,0.1)]">
+<span class="material-symbols-outlined text-black dark:text-white">add</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-b-xl bg-background-light dark:bg-background-dark shadow-[0_2px_4px_rgba(0,0,0,0.1)]">
+<span class="material-symbols-outlined text-black dark:text-white">remove</span>
+</button>
+</div>
+<button class="flex size-10 items-center justify-center rounded-xl bg-background-light dark:bg-background-dark shadow-[0_2px_4px_rgba(0,0,0,0.1)]">
+<span class="material-symbols-outlined text-black dark:text-white">navigation</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-center">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 flex-1 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] shadow-[0_4px_14px_rgba(236,127,19,0.4)] hover:bg-primary/90 transition-colors">
+<span class="truncate">Locate Now</span>
+</button>
+</div>
+<div class="flex flex-col md:flex-row justify-stretch gap-3">
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary/20 dark:bg-primary/30 text-black dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">
+<span class="truncate">Send Voice Prompt</span>
+</button>
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary/20 dark:bg-primary/30 text-black dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">
+<span class="truncate">Guide Light Path</span>
+</button>
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 px-5 bg-primary/20 dark:bg-primary/30 text-black dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 dark:hover:bg-primary/40 transition-colors">
+<span class="truncate">Call Senior</span>
+</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start shadow-[0_0_4px_rgba(0,0,0,0.1)] bg-background-light dark:bg-background-dark">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl" data-alt="A glowing light path animation in a dark room." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5KgbDcikCj4ZxMO820J9dteWaaezqZ4_2O9n_ZJtAu5T62YqMdOpAe9Xrqg7Nq2wbdlvIwv8QmtbJwtZB4EIrn3IFuuxjF6bYlZVVqTaNmdYHf59LEfTZcCD6A3T-I1oD4E52f-OtwHHncc8L5Oh_AnJmfHIhSQ3sJw_sAoINf5Z17FzBzzbwOcnsDve3a3DAVWtPjscczSWVC8O9YvZD_uuHZbv5B0ZOcq9P7wd5jCm0Ytfja-LFlaTMOn9cSE-kXf-k4lMUEKY");'></div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-1 p-4">
+<p class="text-black dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Night-Mode Preview</p>
+<div class="flex items-end gap-3 justify-between">
+<p class="text-black/60 dark:text-white/60 text-base font-normal leading-normal">A gentle, glowing light path to guide the way.</p>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-8 px-4 bg-primary text-white text-sm font-medium leading-normal hover:bg-primary/90 transition-colors">
+<span class="truncate" data-i18n="safety.learn_more">Learn More</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark rounded-xl p-4 shadow-[0_0_4px_rgba(0,0,0,0.1)]">
+<h3 class="text-lg font-bold text-black dark:text-white mb-4" data-i18n="safety.alerts">Alerts</h3>
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3 p-3 rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary">notifications</span>
+<div>
+<p class="text-black dark:text-white font-medium">Left home at 22:17</p>
+<p class="text-black/60 dark:text-white/60 text-sm">Gentle reminder sent.</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary">notifications</span>
+<div>
+<p class="text-black dark:text-white font-medium">Arrived at the Park</p>
+<p class="text-black/60 dark:text-white/60 text-sm">Entered a safe zone at 10:05.</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-primary/10 dark:bg-primary/20">
+<span class="material-symbols-outlined text-primary">battery_horiz_075</span>
+<div>
+<p class="text-black dark:text-white font-medium">Low Battery</p>
+<p class="text-black/60 dark:text-white/60 text-sm">Pendant battery is at 20%.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Language Toggle Button -->
+<button id="lang-toggle" class="fixed top-3 right-3 z-20 px-3 py-1 rounded-full bg-primary text-white text-sm shadow-glow">EN</button>
+</body></html>

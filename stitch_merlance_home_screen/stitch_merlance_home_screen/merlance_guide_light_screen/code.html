@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide Light - Merlance</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+  <script>
+    tailwind.config = { darkMode:'class', theme:{ extend:{ colors:{ primary:'#ec7f13' }, fontFamily:{ display:['Lexend','sans-serif'] } } } }
+  </script>
+</head>
+<body class="bg-[#f8f7f6] dark:bg-[#221910] font-display text-[#1b140d] dark:text-[#f8f7f6]">
+  <script src="../assets/i18n.js"></script>
+  <script src="../assets/app.js"></script>
+  <div class="max-w-xl mx-auto p-6">
+    <header class="flex items-center justify-between mb-4">
+      <a href="../merlance_home_screen/code.html" class="flex items-center gap-2 text-primary"><span class="material-symbols-outlined">arrow_back</span><span>Home</span></a>
+      <button id="lang-toggle" class="px-3 py-1 rounded-full bg-primary text-white text-sm">EN</button>
+    </header>
+    <h1 class="text-2xl font-bold mb-2">Guide Light</h1>
+    <p class="text-[#9a734c] mb-6">Control the necklace’s gentle glow.</p>
+
+    <div class="rounded-xl p-4 bg-white/70 dark:bg-black/20 shadow">
+      <div class="flex items-center justify-between mb-4">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary">wb_incandescent</span>
+          <span class="font-medium">Guide Light</span>
+        </div>
+        <label class="relative inline-flex items-center cursor-pointer">
+          <input id="gl-enabled" type="checkbox" class="sr-only peer"/>
+          <div class="w-12 h-7 bg-gray-300 dark:bg-gray-700 rounded-full peer-checked:bg-primary transition-colors"></div>
+          <div class="absolute top-0.5 left-0.5 w-6 h-6 bg-white rounded-full transition-transform peer-checked:translate-x-5"></div>
+        </label>
+      </div>
+      <div class="flex items-center gap-4">
+        <label class="text-sm">Color</label>
+        <input id="gl-color" type="color" class="w-10 h-10 rounded-full border cursor-pointer"/>
+        <div id="gl-preview" class="flex-1 h-10 rounded-lg" style="background: var(--guide-light-color, #ec7f13);"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
+

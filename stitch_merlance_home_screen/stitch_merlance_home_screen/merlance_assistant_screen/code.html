@@ -1,0 +1,154 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Assistant Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ec7f13",
+            "background-light": "#F5F5F0",
+            "background-dark": "#221910",
+            "ui-light": "#D3D3C7",
+            "ui-dark": "#BDBAAE",
+            "text-light": "#4A4A4A",
+            "text-dark": "#F5F5F0",
+            "accent": "#A3B8A3"
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+          boxShadow: {
+            'glow': '0 0 20px 5px rgba(236, 127, 19, 0.3)',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .glassmorphism {
+      background: rgba(211, 211, 199, 0.2);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .dark .glassmorphism {
+      background: rgba(40, 30, 20, 0.2);
+    }
+  </style>
+
+<button class="min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-medium hover:bg-primary/90 transition-colors">
+<span class="truncate" data-i18n="assistant.set_reminder">Set Reminder</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Your Routines -->
+<div class="flex flex-col gap-4">
+<h3 class="text-xl font-bold tracking-tight px-4" data-i18n="assistant.routines_title">Your Routines</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center gap-4 bg-white/30 dark:bg-black/20 glassmorphism rounded-xl p-4 min-h-[80px] justify-between shadow-md hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-3xl">medication</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="font-medium line-clamp-1">Take Medicine</p>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80 line-clamp-2">3:00 PM - Play 'Time for your pill, Mom'</p>
+</div>
+</div>
+<div class="shrink-0">
+<button class="text-sm font-medium hover:text-primary transition-colors">Edit</button>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white/30 dark:bg-black/20 glassmorphism rounded-xl p-4 min-h-[80px] justify-between shadow-md hover:shadow-lg transition-shadow duration-300">
+<div class="flex items-center gap-4">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-3xl">water_drop</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="font-medium line-clamp-1">Hydration Reminder</p>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80 line-clamp-2">10:00 AM - Glow blue</p>
+</div>
+</div>
+<div class="shrink-0">
+<button class="text-sm font-medium hover:text-primary transition-colors">Edit</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Empty State (Conditional) -->
+<!-- 
+          <div class="text-center py-16 px-6 glassmorphism rounded-xl">
+            <div class="mx-auto size-16 text-primary/50">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-full h-full">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+            </div>
+            <h3 class="mt-2 text-lg font-medium">No routines yet</h3>
+            <p class="mt-1 text-sm text-text-light/80 dark:text-text-dark/80">Create your first reminder above to get started.</p>
+          </div>
+          -->
+<!-- Templates -->
+<div class="flex flex-col gap-4">
+<h3 class="text-xl font-bold tracking-tight px-4" data-i18n="assistant.templates_title">Get Started with Templates</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+<div class="flex flex-col items-start gap-2 bg-white/30 dark:bg-black/20 glassmorphism rounded-xl p-4 shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-3xl">local_drink</span>
+</div>
+<p class="font-medium">Hydration Reminder</p>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80">Set a gentle glow to remind them to drink water.</p>
+</div>
+<div class="flex flex-col items-start gap-2 bg-white/30 dark:bg-black/20 glassmorphism rounded-xl p-4 shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-3xl">wb_sunny</span>
+</div>
+<p class="font-medium">Morning Check-in</p>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80">Play a warm "Good morning" message at 8 AM.</p>
+</div>
+<div class="flex flex-col items-start gap-2 bg-white/30 dark:bg-black/20 glassmorphism rounded-xl p-4 shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer">
+<div class="text-accent flex items-center justify-center rounded-lg bg-accent/20 shrink-0 size-12">
+<span class="material-symbols-outlined text-3xl">dark_mode</span>
+</div>
+<p class="font-medium">Evening Wind-down</p>
+<p class="text-sm text-text-light/80 dark:text-text-dark/80">Play calming music when it gets dark.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+<style>
+    #offline-toggle:checked + .block {
+      background-color: #A3B8A3; /* accent color */
+    }
+    #offline-toggle:checked + .block .dot {
+      transform: translateX(100%);
+    }
+  </style>
+<!-- Floating Language Toggle Button -->
+<button id="lang-toggle" class="fixed top-3 right-3 z-20 px-3 py-1 rounded-full bg-primary text-white text-sm shadow-glow">銝?/button>
+</body></html>
+<!-- Floating Language Toggle Button -->
+<button id="lang-toggle" class="fixed top-3 right-3 z-20 px-3 py-1 rounded-full bg-primary text-white text-sm shadow-glow">銝?/button>
+
+
+
+
